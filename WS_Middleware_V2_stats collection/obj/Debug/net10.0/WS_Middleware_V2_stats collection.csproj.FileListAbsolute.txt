@@ -1,0 +1,97 @@
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\bin\Debug\net10.0\appsettings.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\bin\Debug\net10.0\WS_Middleware_V2_stats collection.staticwebassets.runtime.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\bin\Debug\net10.0\WS_Middleware_V2_stats collection.staticwebassets.endpoints.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\bin\Debug\net10.0\WS_Middleware_V2_stats collection.exe
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\bin\Debug\net10.0\WS_Middleware_V2_stats collection.deps.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\bin\Debug\net10.0\WS_Middleware_V2_stats collection.runtimeconfig.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\bin\Debug\net10.0\WS_Middleware_V2_stats collection.dll
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\bin\Debug\net10.0\WS_Middleware_V2_stats collection.pdb
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.AssemblyInfoInputs.cache
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.AssemblyInfo.cs
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.csproj.CoreCompileInputs.cache
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.RazorAssemblyInfo.cache
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.RazorAssemblyInfo.cs
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\scopedcss\bundle\WS_Middleware_V2_stats collection.styles.css
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\scopedcss\projectbundle\WS_Middleware_V2_stats collection.bundle.scp.css
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\fr4ofo3guj-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\0ts79js1k3-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\5fd6yn4l5y-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\qyd7bvn5z3-{0}-t1cqhe9u97-t1cqhe9u97.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\p1xjlasbti-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\7qb399qb5t-{0}-sejl45xvog-sejl45xvog.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\an6e3x6v9r-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\fnq566l96h-{0}-xvp3kq03qx-xvp3kq03qx.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\t0f7wj0ke3-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\bfdchd40sk-{0}-22vffe00uq-22vffe00uq.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\f6fuzny51j-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\n4bhrd6ioh-{0}-qesaa3a1fm-qesaa3a1fm.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\z7eawfp5pi-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\77vhzy4h26-{0}-tmc1g35s3z-tmc1g35s3z.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\b5468btwhy-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\87qo9emv62-{0}-rxsg74s51o-rxsg74s51o.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\3mef5wumfz-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\w9fbt5tbod-{0}-q9ht133ko3-q9ht133ko3.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\9bjuocs77y-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\n7j0qk0w8z-{0}-gye83jo8yx-gye83jo8yx.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\34gx0ldb4j-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\lh8soezc79-{0}-wl58j5mj3v-wl58j5mj3v.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\0k20njb9zk-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\mefy6ddn7j-{0}-d4r6k3f320-d4r6k3f320.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\fqx1hyp1s6-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\2gan6n2m8a-{0}-keugtjm085-keugtjm085.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\65kt8sa9pb-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\de7xnmyu8m-{0}-zub09dkrxp-zub09dkrxp.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\nl6dkeh4gm-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\insxlbou5t-{0}-43atpzeawx-43atpzeawx.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\dpz0pxl4ml-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\rqydod7gue-{0}-ynyaa8k90p-ynyaa8k90p.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\cl6fjz1m6j-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\pv7wwm5cc6-{0}-c63t5i9ira-c63t5i9ira.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\a1hi9mupkh-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\wtjjsmsc69-{0}-4094rpi4f9-4094rpi4f9.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\6ead0jzg9f-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\nst25q2nqy-{0}-hd3gran6i8-hd3gran6i8.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\jholtn9ggj-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\f5coy00j7r-{0}-ltid2c489k-ltid2c489k.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\bmldsoid0b-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\7zvfu4za6z-{0}-8vyfqsqgz1-8vyfqsqgz1.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\7iajepeia0-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\jkuw1ekioe-{0}-u9q1upor1n-u9q1upor1n.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\14vcg3lp08-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\vg2cieq7de-{0}-4d85u1mtcx-4d85u1mtcx.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\2ftrk8zokn-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\63xzb4nkdh-{0}-03hjc8e09r-03hjc8e09r.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\8tpapquu7h-{0}-48y08845bh-48y08845bh.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\iu7t1ni3jp-{0}-356vix0kms-356vix0kms.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\r4ilq09mio-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\plc8yqkmo7-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\4nwj249y4t-{0}-worgj0nhwm-worgj0nhwm.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\2qmj5ezml0-{0}-gk0pw8i4co-gk0pw8i4co.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\reh7g4xjtc-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\sc9dly5x1h-{0}-d6nrnj6jjx-d6nrnj6jjx.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\nb26gz7zyv-{0}-m9qm4tazc0-m9qm4tazc0.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\udipxfwspm-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\284v4n85lo-{0}-jjsuc0puko-jjsuc0puko.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\0m0m4fy216-{0}-9vr69e8ynj-9vr69e8ynj.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\hywqg8hv7g-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\zipor46rfx-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\vs2zicjwxa-{0}-cnel7c6fk2-cnel7c6fk2.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\compressed\a7zrg9eybb-{0}-cnel7c6fk2-cnel7c6fk2.gz
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.dll
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\refint\WS_Middleware_V2_stats collection.dll
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.pdb
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\WS_Middleware_V2_stats collection.genruntimeconfig.cache
+C:\Users\User\RiderProjects\WS_Middleware_V2_stats collection\WS_Middleware_V2_stats collection\obj\Debug\net10.0\ref\WS_Middleware_V2_stats collection.dll

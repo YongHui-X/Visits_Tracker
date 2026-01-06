@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+   
+}
+
+<div class="text-center">
+    <h1 class="display-4">Home</h1>
+    <h5>You have reached Home page</h5><br/>
+    <p>This mini project tracks the number of visits to Home or about page using middleware</p>
+    <p>Check out Stats page for more info</p>
+    @*below is just a normal text link not part of a tab. *@
+    @Html.ActionLink("Stats", "Index", "Stats")
+</div>
